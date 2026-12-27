@@ -1,0 +1,13 @@
+[package]
+name = "beacon-hizmet"
+version = "1.0.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Beacon'ın sayan, durduran ve sınırlayan küçük sistem hizmeti"
+
+[lib]
+name = "beacon_hizmet"
+
+[dependencies]
+serde_json = "1"
+libc = "0.2"
