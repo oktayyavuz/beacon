@@ -1,0 +1,13 @@
+[package]
+name = "beacon-cekirdek"
+version = "1.0.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+beacon-hizmet = { path = "../hizmet" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+libc = "0.2"
+qrcodegen = "1.8"
+zbus = "6"
